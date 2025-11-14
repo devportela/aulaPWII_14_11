@@ -1,3 +1,9 @@
+<?php
+
+require 'config.php';
+
+
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -9,10 +15,9 @@
 <body>
 <h1>Banco XYZ</h1>
 <h3>Correntista</h3>
-Titular: Gustavo Portela De Lima <br>
-Agencia: 123 <br>
-Conta: 123 <br>
-Saldo R$ 1,00 <br>
+Titular: <?php echo $dados['titular'];?> <br>
+Agencia: <?php echo $dados['conta'];?> <br>
+Saldo: <?php echo $dados['saldo'];?>
 
 <a href="sair.php"></a> <br>
 <hr>
