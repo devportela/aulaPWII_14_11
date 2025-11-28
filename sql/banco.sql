@@ -2,10 +2,10 @@ create database caixaEletronico;
 use caixaEletronico;
 create table contas(
     id int primary key auto_increment,
+    
     titular varchar(100),
     agencia int,
-    conta int,
-    senha varchar(32),
+    conta int,senha varchar(32),
     saldo float;
 );
 create table historico(
